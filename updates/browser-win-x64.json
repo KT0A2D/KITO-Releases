@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "repository": "KT0A2D/KITO-Releases",
+  "channel": "browser",
+  "platform": "win-x64",
+  "version": "0.2.0-browser.2",
+  "bytes": 177384763,
+  "sha256": "bafbaabfff285ac1b9f10367a4289b7ed029d5ef6d888f8e3eb40a3ee5ec6cdf"
+}
